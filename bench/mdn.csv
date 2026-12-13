@@ -1,0 +1,25 @@
+group,page,ms,requests,code_nodes,linked_code,links,translation
+first,Array/map,1327,1,2,1,1,该 map() 方法，用于 Array 实例，会创建一个新数组，该数组由对调用数组中的每个元素调用所提供的函数所产生的结果填充。
+first,Array/filter,828,1,2,1,2,该 filter() 方法，用于 Array 实例，会创建一个 给定数组部分的浅拷贝 ，该拷贝仅筛选出通过所提供函数实现的测试的给定数组元素。
+first,Array/push,827,1,2,1,1,该 push() 方法，用于 Array 实例时，将指定元素添加到数组末尾，并返回数组的新长度。
+first,String/slice,821,1,2,1,1,该 slice() 方法，在使用 String 值时，提取此字符串的一部分并将其作为新字符串返回，而不修改原始字符串。
+first,Map/get,1344,1,5,1,1,该 get() 方法，用于 Map 实例时，返回与此 Map中键对应的值，如果没有该键则返回 undefined 。对象值以最初存储的相同引用形式返回，而非作为副本，因此对返回对象的修改将反映到任何持有该引用的地方，包括内部 Map.
+first,Set/size,829,1,2,1,1,该 size 访问器属性，与 Set 实例配合使用，返回此集合中（唯一）元素的数量。
+first,Promise/then,1332,1,4,2,3,该 then() 方法在 Promise 实例中使用，最多接受两个参数：用于 Promise的 fulfilled 和 rejected 情况的回调函数。它将该回调函数在被调用的 Promise 内部存储，并立即返回一个 Promise 对象，使您能够 链式 调用其他 Promise 方法。
+first,Object/keys,826,1,1,0,0,该 Object.keys() 静态方法返回一个给定对象自身可枚举的字符串键属性名称数组。
+additional,Array/find,1357,1,3,2,2,该 find() 方法，用于 Array 实例，返回所提供的数组中满足所提供的测试函数的第一个元素。如果没有值满足测试函数，则返回 undefined 。
+additional,Array/reduce,1337,1,2,1,1,该 reduce() 方法，在 Array 实例中使用时，按顺序对数组的每个元素执行用户提供的“reducer”回调函数，传入前一个元素计算的返回值。对数组的所有元素依次运行reducer的最终结果是一个单一值。
+additional,Array/join,1361,1,2,1,1,该 join() 方法，用于 Array 实例时，返回一个新的字符串，该字符串由此数组中的所有元素拼接而成，用逗号或指定的分隔符字符串分隔。如果数组仅有一个项，则返回该项的字符串化形式，且不使用分隔符。
+additional,String/includes,1322,1,4,1,1,该 includes() 方法，在使用 String 值时，执行区分大小写的搜索以确定给定字符串是否可能在该字符串中找到，并相应返回 true 或 false 。
+additional,String/replace,1820,1,8,2,2,该 replace() 方法，在使用 String 值时，会返回一个新字符串，其中包含一次、若干次或全部匹配项，其中 pattern 被 replacement替换。 pattern 可以是字符串或 RegExp，而 replacement 可以是字符串或为每次匹配调用的函数。如果 pattern 是字符串，则仅替换第一次出现。原始字符串保持不变。
+additional,Map/has,1328,1,3,1,1,该 has() 方法，用于 Map 实例，返回一个布尔值，指示具有指定键的条目是否存在于此 Map 中。
+additional,Set/add,843,1,2,1,1,该 add() 方法，在 Set 实例中使用时，若指定值尚未存在于该集合中，则将其插入到该集合中。
+additional,RegExp/test,831,1,4,1,1,该 test() 方法，在与 RegExp 实例一起使用时，使用此正则表达式执行搜索，以在正则表达式与指定字符串之间进行匹配。若存在匹配则返回 true ；否则返回 false 。
+extended,String/replaceAll,1900,1,7,2,2,该 replaceAll() 方法，在使用 String 值时，会返回一个新字符串，其中所有匹配项中的 pattern 都会被替换为 replacement。 pattern 可以是字符串或 RegExp，而 replacement 可以是字符串，也可以是针对每个匹配项要调用的函数。原始字符串保持不变。
+extended,Promise/all,1826,1,2,1,1,该 Promise.all() 静态方法接收 Promise 的可迭代对象作为输入，并返回单个 Promise。当所有输入中的 Promise 都成功完成时（包括传递空可迭代对象时），返回的 Promise 即会兑现，其结果为一组兑现值数组。如果输入中的任何 Promise 失败，该 Promise 即会被拒绝，并附带此首次拒绝原因。
+extended,Promise/any,1340,1,3,2,2,该 Promise.any() 静态方法接收 Promise 的可迭代对象作为输入，并返回单个 Promise。当输入中的任意 Promise fulfilled 时，该返回的 Promise 便会满足，其首个 fulfilled 值为该值。当输入中的所有 Promise reject 时（包括传递空可迭代对象时），该方法会拒绝，并返回一个 AggregateError ，其中包含一组拒绝原因数组。
+extended,Promise/race,1326,1,2,1,1,该 Promise.race() 静态方法接收 Promise 的可迭代对象作为输入，并返回单个 Promise。该返回的 Promise 以首个结算的 Promise 的最终状态作为最终结算结果。
+extended,Array/splice,1840,5,2,1,2,这个 splice() 方法 Array 实例通过移除或替换现有元素和/或添加新元素来改变数组的内容 到位.
+extended,Map/set,1322,1,3,1,1,该 set() 方法，在与 Map 实例一起使用时，会向此 Map添加一个带有指定键和值的新条目，或者如果键已存在，则更新现有条目。
+extended,Array/slice,3369,10,7,1,2,这个 slice() 方法 Array 实例返回一个 浅拷贝 将数组的一部分放入一个新数组对象中，该新数组对象从 start 到 end (end 不包含）其中 start 并且 end 表示该数组中项的索引。原始数组不会被修改。
+extended,Array/flatMap,1845,1,5,3,3,该 flatMap() 方法，用于 Array 实例时，通过将给定的回调函数应用于数组的每个元素，然后将该结果扁平化一层来返回一个新数组。它等同于深度为1的 map() 后跟 flat() （arr.map(...args).flat()），但比分别调用这两个方法略具效率。
